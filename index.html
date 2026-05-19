@@ -1,0 +1,3018 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hoàng Mạnh Đạt — Sinh viên Luật | Legal Creator</title>
+  <meta name="description" content="Hoàng Mạnh Đạt — Sinh viên năm 3 Đại học Luật Hà Nội, TikTok Legal Creator, Frontend Developer. Portfolio & CV Online." />
+  <meta name="keywords" content="Hoàng Mạnh Đạt, sinh viên luật, Đại học Luật Hà Nội, legal creator, TikTok pháp luật" />
+  <meta property="og:title" content="Hoàng Mạnh Đạt — Portfolio & CV Online" />
+  <meta property="og:description" content="Sinh viên năm 3 Đại học Luật Hà Nội | Legal Content Creator | Frontend Developer" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://hoangmanhdatofficial.github.io" />
+  <link rel="canonical" href="https://hoangmanhdatofficial.github.io" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,200;0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&family=DM+Mono:wght@300;400;500&display=swap" />
+
+  <style>
+    /* ============================================================
+       CSS CUSTOM PROPERTIES — Edit colors/spacing here
+    ============================================================ */
+    :root {
+      --navy-950: #040b18;
+      --navy-900: #071428;
+      --navy-800: #0c2245;
+      --navy-700: #123569;
+      --navy-600: #1a4a8a;
+      --navy-500: #1e5fa8;
+      --navy-400: #3278c5;
+      --navy-300: #5b9bd6;
+      --navy-200: #a8cce8;
+      --navy-100: #ddeef8;
+      --navy-50:  #f0f7fc;
+
+      --white:    #ffffff;
+      --gray-50:  #f8f9fa;
+      --gray-100: #f1f3f5;
+      --gray-200: #e9ecef;
+      --gray-300: #dee2e6;
+      --gray-400: #ced4da;
+      --gray-500: #adb5bd;
+      --gray-600: #6c757d;
+      --gray-700: #495057;
+      --gray-800: #343a40;
+      --gray-900: #212529;
+
+      --gold:     #c9a84c;
+      --gold-light: #e8c97a;
+
+      /* Semantic */
+      --bg:          var(--white);
+      --bg-subtle:   var(--navy-50);
+      --bg-muted:    var(--gray-100);
+      --surface:     var(--white);
+      --surface-elevated: var(--white);
+      --border:      var(--gray-200);
+      --border-subtle: var(--gray-100);
+      --text-primary: var(--gray-900);
+      --text-secondary: var(--gray-600);
+      --text-tertiary: var(--gray-400);
+      --accent:      var(--navy-600);
+      --accent-hover: var(--navy-700);
+      --accent-light: var(--navy-100);
+
+      /* Spacing */
+      --section-py: 7rem;
+      --container: 72rem;
+      --radius-sm: 0.375rem;
+      --radius:    0.75rem;
+      --radius-lg: 1.25rem;
+      --radius-xl: 2rem;
+
+      /* Typography */
+      --font-display: 'Cormorant Garamond', Georgia, serif;
+      --font-body:    'DM Sans', system-ui, sans-serif;
+      --font-mono:    'DM Mono', 'Courier New', monospace;
+
+      /* Shadows */
+      --shadow-sm: 0 1px 3px rgba(4,11,24,0.06), 0 1px 2px rgba(4,11,24,0.04);
+      --shadow:    0 4px 16px rgba(4,11,24,0.08), 0 2px 6px rgba(4,11,24,0.04);
+      --shadow-lg: 0 16px 40px rgba(4,11,24,0.12), 0 4px 12px rgba(4,11,24,0.06);
+      --shadow-xl: 0 32px 64px rgba(4,11,24,0.16), 0 8px 24px rgba(4,11,24,0.08);
+
+      /* Transitions */
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out:   cubic-bezier(0.4, 0, 0.2, 1);
+      --duration-fast: 150ms;
+      --duration:      280ms;
+      --duration-slow: 500ms;
+    }
+
+    /* Dark mode */
+    [data-theme="dark"] {
+      --bg:          #090f1a;
+      --bg-subtle:   #0d1526;
+      --bg-muted:    #111d33;
+      --surface:     #111d33;
+      --surface-elevated: #162440;
+      --border:      #1e3050;
+      --border-subtle: #162440;
+      --text-primary: #e8f0fa;
+      --text-secondary: #8ba5c8;
+      --text-tertiary: #4a6585;
+      --accent:      var(--navy-400);
+      --accent-hover: var(--navy-300);
+      --accent-light: rgba(50,120,197,0.15);
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
+      --shadow:    0 4px 16px rgba(0,0,0,0.4);
+      --shadow-lg: 0 16px 40px rgba(0,0,0,0.5);
+      --shadow-xl: 0 32px 64px rgba(0,0,0,0.6);
+    }
+
+    /* ============================================================
+       RESET & BASE
+    ============================================================ */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text-primary);
+      line-height: 1.7;
+      overflow-x: hidden;
+      transition: background var(--duration) var(--ease-in-out),
+                  color var(--duration) var(--ease-in-out);
+    }
+
+    img { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { cursor: pointer; border: none; background: none; font: inherit; }
+    ul, ol { list-style: none; }
+    input, textarea { font: inherit; }
+
+    /* ============================================================
+       SCROLL PROGRESS BAR
+    ============================================================ */
+    #scroll-progress {
+      position: fixed;
+      top: 0; left: 0;
+      height: 2px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--navy-600), var(--navy-400), var(--gold));
+      z-index: 9999;
+      transition: width 0.1s linear;
+    }
+
+    /* ============================================================
+       CUSTOM CURSOR
+    ============================================================ */
+    .cursor-dot {
+      position: fixed;
+      width: 6px; height: 6px;
+      background: var(--accent);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9998;
+      transform: translate(-50%, -50%);
+      transition: transform 0.05s, opacity 0.3s;
+    }
+    .cursor-ring {
+      position: fixed;
+      width: 28px; height: 28px;
+      border: 1.5px solid var(--accent);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9997;
+      transform: translate(-50%, -50%);
+      transition: transform 0.12s var(--ease-out-expo), width 0.25s, height 0.25s, opacity 0.3s;
+      opacity: 0.5;
+    }
+    .cursor-ring.hover {
+      width: 44px; height: 44px;
+      opacity: 0.8;
+      border-color: var(--gold);
+    }
+    @media (pointer: coarse) { .cursor-dot, .cursor-ring { display: none; } }
+
+    /* ============================================================
+       LOADING SCREEN
+    ============================================================ */
+    #loading-screen {
+      position: fixed;
+      inset: 0;
+      background: var(--navy-950);
+      z-index: 10000;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      gap: 1.5rem;
+      transition: opacity 0.6s var(--ease-in-out), visibility 0.6s;
+    }
+    #loading-screen.hidden {
+      opacity: 0;
+      visibility: hidden;
+    }
+    .loading-monogram {
+      font-family: var(--font-display);
+      font-size: 3rem;
+      font-weight: 600;
+      color: var(--white);
+      letter-spacing: 0.05em;
+    }
+    .loading-monogram span {
+      color: var(--gold);
+    }
+    .loading-bar-wrap {
+      width: 120px;
+      height: 1px;
+      background: rgba(255,255,255,0.15);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .loading-bar {
+      height: 100%;
+      background: linear-gradient(90deg, var(--navy-400), var(--gold));
+      border-radius: 99px;
+      animation: loadingBar 1.4s var(--ease-out-expo) forwards;
+    }
+    @keyframes loadingBar {
+      from { width: 0; }
+      to { width: 100%; }
+    }
+
+    /* ============================================================
+       UTILITY CLASSES
+    ============================================================ */
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    @media (min-width: 768px) { .container { padding: 0 2.5rem; } }
+    @media (min-width: 1200px) { .container { padding: 0 3rem; } }
+
+    .section { padding: var(--section-py) 0; }
+    .section-alt { background: var(--bg-subtle); }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 1rem;
+    }
+    .section-label::before {
+      content: '';
+      display: block;
+      width: 1.5rem;
+      height: 1px;
+      background: var(--accent);
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--text-primary);
+      margin-bottom: 1.25rem;
+    }
+
+    .section-subtitle {
+      font-size: 1.0625rem;
+      color: var(--text-secondary);
+      max-width: 52ch;
+      line-height: 1.75;
+    }
+
+    .section-header {
+      margin-bottom: 4rem;
+    }
+
+    /* Reveal animations */
+    .reveal {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.7s var(--ease-out-expo), transform 0.7s var(--ease-out-expo);
+    }
+    .reveal.visible {
+      opacity: 1;
+      transform: none;
+    }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* ============================================================
+       NAVBAR
+    ============================================================ */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 1.25rem 0;
+      transition: all var(--duration) var(--ease-in-out);
+    }
+    #navbar.scrolled {
+      padding: 0.875rem 0;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(20px) saturate(180%);
+      -webkit-backdrop-filter: blur(20px) saturate(180%);
+      border-bottom: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+    }
+    [data-theme="dark"] #navbar.scrolled {
+      background: rgba(9,15,26,0.88);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: var(--font-display);
+      font-size: 1.375rem;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      color: var(--text-primary);
+      transition: color var(--duration-fast);
+    }
+    .nav-logo span { color: var(--accent); }
+    .nav-logo:hover { color: var(--accent); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .nav-link {
+      font-size: 0.875rem;
+      font-weight: 400;
+      color: var(--text-secondary);
+      padding: 0.5rem 0.875rem;
+      border-radius: var(--radius-sm);
+      transition: all var(--duration-fast);
+      letter-spacing: 0.01em;
+    }
+    .nav-link:hover {
+      color: var(--text-primary);
+      background: var(--bg-subtle);
+    }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+
+    /* Theme toggle */
+    .theme-toggle {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.25rem; height: 2.25rem;
+      border-radius: var(--radius-sm);
+      color: var(--text-secondary);
+      transition: all var(--duration-fast);
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .theme-toggle:hover {
+      color: var(--text-primary);
+      border-color: var(--border);
+      background: var(--bg-muted);
+    }
+    .theme-toggle svg { width: 1rem; height: 1rem; }
+    [data-theme="dark"] .icon-sun { display: block; }
+    [data-theme="dark"] .icon-moon { display: none; }
+    [data-theme="light"] .icon-sun { display: none; }
+    [data-theme="light"] .icon-moon { display: block; }
+
+    /* CTA button in nav */
+    .btn-nav-cta {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      padding: 0.5rem 1.125rem;
+      border-radius: var(--radius-sm);
+      background: var(--navy-800);
+      color: var(--white);
+      transition: all var(--duration-fast);
+      letter-spacing: 0.02em;
+    }
+    .btn-nav-cta:hover {
+      background: var(--navy-700);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+    [data-theme="dark"] .btn-nav-cta {
+      background: var(--navy-500);
+    }
+    [data-theme="dark"] .btn-nav-cta:hover {
+      background: var(--navy-400);
+    }
+
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      justify-content: center;
+      gap: 5px;
+      width: 2.25rem; height: 2.25rem;
+      padding: 0.5rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .hamburger span {
+      display: block;
+      width: 100%; height: 1.5px;
+      background: var(--text-primary);
+      border-radius: 99px;
+      transition: all var(--duration);
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(6.5px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-6.5px) rotate(-45deg); }
+
+    /* Mobile menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      top: 0;
+      background: var(--bg);
+      z-index: 999;
+      padding: 6rem 2rem 3rem;
+      flex-direction: column;
+      gap: 0.5rem;
+      transform: translateX(100%);
+      transition: transform var(--duration-slow) var(--ease-out-expo);
+    }
+    .mobile-menu.open {
+      display: flex;
+      transform: translateX(0);
+    }
+    .mobile-menu-link {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border-subtle);
+      transition: color var(--duration-fast), padding-left var(--duration);
+    }
+    .mobile-menu-link:hover {
+      color: var(--accent);
+      padding-left: 0.5rem;
+    }
+
+    @media (max-width: 900px) {
+      .nav-links, .btn-nav-cta { display: none; }
+      .hamburger { display: flex; }
+    }
+
+    /* ============================================================
+       HERO SECTION
+    ============================================================ */
+    #hero {
+      min-height: 100svh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      padding: 8rem 0 5rem;
+    }
+
+    /* Hero background geometry */
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .hero-bg-circle {
+      position: absolute;
+      border-radius: 50%;
+      filter: blur(80px);
+      opacity: 0.07;
+    }
+    .hero-bg-circle-1 {
+      width: 600px; height: 600px;
+      background: var(--navy-500);
+      top: -150px; right: -100px;
+    }
+    .hero-bg-circle-2 {
+      width: 400px; height: 400px;
+      background: var(--gold);
+      bottom: 0; left: -80px;
+      opacity: 0.05;
+    }
+    .hero-grid-lines {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(var(--border-subtle) 1px, transparent 1px),
+        linear-gradient(90deg, var(--border-subtle) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(ellipse at 70% 40%, black 20%, transparent 70%);
+      opacity: 0.4;
+    }
+    [data-theme="dark"] .hero-grid-lines { opacity: 0.2; }
+
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.625rem;
+      font-family: var(--font-mono);
+      font-size: 0.6875rem;
+      font-weight: 400;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-tertiary);
+      margin-bottom: 1.5rem;
+    }
+    .hero-eyebrow::before {
+      content: '';
+      width: 2rem; height: 1px;
+      background: var(--text-tertiary);
+    }
+
+    .hero-name {
+      font-family: var(--font-display);
+      font-size: clamp(2.75rem, 6vw, 5rem);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--text-primary);
+      margin-bottom: 1rem;
+    }
+    .hero-name .first-name { display: block; }
+    .hero-name .last-name {
+      display: block;
+      color: var(--accent);
+    }
+
+    .hero-title {
+      font-size: 1.0625rem;
+      color: var(--text-secondary);
+      margin-bottom: 0.5rem;
+      font-weight: 400;
+    }
+
+    /* Typing animation */
+    #typing-text {
+      font-family: var(--font-mono);
+      font-size: 0.9375rem;
+      color: var(--accent);
+      min-height: 1.5em;
+      margin-bottom: 2.5rem;
+    }
+    .typing-cursor {
+      display: inline-block;
+      width: 2px;
+      height: 1em;
+      background: var(--accent);
+      margin-left: 1px;
+      vertical-align: middle;
+      animation: blink 1s step-end infinite;
+    }
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0; }
+    }
+
+    .hero-desc {
+      font-size: 1rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      max-width: 48ch;
+      margin-bottom: 2.5rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.875rem;
+      margin-bottom: 3rem;
+    }
+
+    /* Buttons */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      padding: 0.8125rem 1.75rem;
+      border-radius: var(--radius-sm);
+      background: var(--navy-800);
+      color: var(--white);
+      transition: all var(--duration) var(--ease-out-expo);
+      letter-spacing: 0.01em;
+      position: relative;
+      overflow: hidden;
+    }
+    .btn-primary::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(255,255,255,0.08), transparent);
+      opacity: 0;
+      transition: opacity var(--duration-fast);
+    }
+    .btn-primary:hover {
+      background: var(--navy-700);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    .btn-primary:hover::before { opacity: 1; }
+    [data-theme="dark"] .btn-primary { background: var(--navy-500); }
+    [data-theme="dark"] .btn-primary:hover { background: var(--navy-400); }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      padding: 0.8125rem 1.75rem;
+      border-radius: var(--radius-sm);
+      background: transparent;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      transition: all var(--duration) var(--ease-out-expo);
+      letter-spacing: 0.01em;
+    }
+    .btn-secondary:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      transform: translateY(-2px);
+      background: var(--accent-light);
+    }
+
+    .btn-primary svg, .btn-secondary svg { width: 1rem; height: 1rem; flex-shrink: 0; }
+
+    /* Hero stats */
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+    }
+    .hero-stat-value {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1;
+      letter-spacing: -0.03em;
+    }
+    .hero-stat-label {
+      font-size: 0.75rem;
+      color: var(--text-tertiary);
+      margin-top: 0.25rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    /* Hero avatar side */
+    .hero-visual {
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      position: relative;
+    }
+    .hero-avatar-wrap {
+      position: relative;
+      width: 340px; height: 420px;
+    }
+    .hero-avatar-bg {
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-xl);
+      background: linear-gradient(145deg, var(--navy-100) 0%, var(--navy-200) 100%);
+      transform: rotate(3deg);
+      transition: transform var(--duration-slow) var(--ease-out-expo);
+    }
+    [data-theme="dark"] .hero-avatar-bg {
+      background: linear-gradient(145deg, var(--navy-800), var(--navy-700));
+    }
+    .hero-avatar-wrap:hover .hero-avatar-bg {
+      transform: rotate(1deg) scale(1.01);
+    }
+    .hero-avatar-img {
+      position: absolute;
+      inset: 0;
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      background: var(--bg-muted);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    /* Placeholder avatar — replace <img> src with your actual photo */
+    .avatar-placeholder {
+      width: 100%; height: 100%;
+      background: linear-gradient(160deg, var(--navy-800) 0%, var(--navy-600) 60%, var(--navy-400) 100%);
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .avatar-placeholder::before {
+      content: 'HMĐ';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -60%);
+      font-family: var(--font-display);
+      font-size: 5rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.15);
+      letter-spacing: -0.04em;
+    }
+    .avatar-placeholder-note {
+      position: absolute;
+      bottom: 1rem;
+      font-size: 0.7rem;
+      font-family: var(--font-mono);
+      color: rgba(255,255,255,0.4);
+      letter-spacing: 0.1em;
+    }
+
+    /* Floating badge */
+    .hero-badge {
+      position: absolute;
+      bottom: -1rem; left: -2rem;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.875rem 1.25rem;
+      box-shadow: var(--shadow-lg);
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      white-space: nowrap;
+    }
+    .hero-badge-icon {
+      width: 2.25rem; height: 2.25rem;
+      border-radius: 0.5rem;
+      background: linear-gradient(135deg, var(--navy-600), var(--navy-400));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .hero-badge-title {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .hero-badge-sub {
+      font-size: 0.6875rem;
+      color: var(--text-tertiary);
+      margin-top: 1px;
+    }
+
+    /* Hero dot indicator */
+    .hero-availability {
+      position: absolute;
+      top: -0.75rem; right: -1rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 99px;
+      padding: 0.375rem 0.75rem;
+      font-size: 0.6875rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      box-shadow: var(--shadow);
+    }
+    .hero-availability-dot {
+      width: 6px; height: 6px;
+      border-radius: 50%;
+      background: #22c55e;
+      animation: pulse-green 2s ease-in-out infinite;
+    }
+    @keyframes pulse-green {
+      0%, 100% { opacity: 1; box-shadow: 0 0 0 0 rgba(34,197,94,0.4); }
+      50% { box-shadow: 0 0 0 5px rgba(34,197,94,0); }
+    }
+
+    @media (max-width: 900px) {
+      .hero-inner { grid-template-columns: 1fr; gap: 3rem; }
+      .hero-visual { justify-content: center; order: -1; }
+      .hero-avatar-wrap { width: 260px; height: 320px; }
+      .hero-badge { left: -0.5rem; }
+    }
+    @media (max-width: 500px) {
+      .hero-stats { gap: 1.5rem; }
+      .hero-stat-value { font-size: 1.5rem; }
+    }
+
+    /* ============================================================
+       ABOUT SECTION
+    ============================================================ */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 5fr 4fr;
+      gap: 5rem;
+      align-items: start;
+    }
+    .about-text p {
+      color: var(--text-secondary);
+      line-height: 1.85;
+      margin-bottom: 1.25rem;
+      font-size: 1.0625rem;
+    }
+    .about-text p:first-of-type {
+      font-size: 1.125rem;
+      color: var(--text-primary);
+      font-weight: 400;
+    }
+    .about-highlights {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .about-highlight-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.875rem;
+      padding: 1.125rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      transition: all var(--duration) var(--ease-out-expo);
+    }
+    .about-highlight-item:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+      transform: translateX(4px);
+    }
+    .about-highlight-icon {
+      width: 2rem; height: 2rem;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 0.5rem;
+      font-size: 0.875rem;
+    }
+    .about-highlight-title {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.2rem;
+    }
+    .about-highlight-desc {
+      font-size: 0.8125rem;
+      color: var(--text-tertiary);
+    }
+
+    @media (max-width: 768px) {
+      .about-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+
+    /* ============================================================
+       SKILLS SECTION
+    ============================================================ */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .skill-category {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      transition: all var(--duration) var(--ease-out-expo);
+    }
+    .skill-category:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+      transform: translateY(-3px);
+    }
+    .skill-category-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+    .skill-category-icon {
+      width: 2.5rem; height: 2.5rem;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 0.625rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.125rem;
+    }
+    .skill-category-title {
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .skill-item {
+      margin-bottom: 1.125rem;
+    }
+    .skill-item:last-child { margin-bottom: 0; }
+    .skill-item-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.4rem;
+    }
+    .skill-name {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      font-weight: 400;
+    }
+    .skill-pct {
+      font-family: var(--font-mono);
+      font-size: 0.6875rem;
+      color: var(--text-tertiary);
+    }
+    .skill-bar {
+      height: 3px;
+      background: var(--bg-muted);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .skill-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--navy-600), var(--navy-400));
+      border-radius: 99px;
+      transform-origin: left;
+      transform: scaleX(0);
+      transition: transform 1s var(--ease-out-expo);
+    }
+    .skill-bar-fill.animated { transform: scaleX(1); }
+
+    /* Soft skills as chips */
+    .soft-skills-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-top: 0.5rem;
+    }
+    .soft-skill-chip {
+      font-size: 0.8125rem;
+      padding: 0.35rem 0.875rem;
+      border-radius: 99px;
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      background: var(--bg-subtle);
+      transition: all var(--duration-fast);
+      cursor: default;
+    }
+    .soft-skill-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+
+    /* ============================================================
+       EDUCATION — TIMELINE
+    ============================================================ */
+    .timeline {
+      position: relative;
+      padding-left: 2rem;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0; top: 0.625rem; bottom: 0;
+      width: 1px;
+      background: linear-gradient(to bottom, var(--accent), transparent);
+    }
+    .timeline-item {
+      position: relative;
+      padding-bottom: 3rem;
+    }
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-dot {
+      position: absolute;
+      left: -2rem;
+      top: 0.5rem;
+      width: 0.625rem; height: 0.625rem;
+      border-radius: 50%;
+      background: var(--accent);
+      border: 2px solid var(--bg);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+    .timeline-period {
+      font-family: var(--font-mono);
+      font-size: 0.6875rem;
+      color: var(--text-tertiary);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+    .timeline-title {
+      font-family: var(--font-display);
+      font-size: 1.375rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.25;
+      margin-bottom: 0.25rem;
+    }
+    .timeline-org {
+      font-size: 0.9375rem;
+      color: var(--accent);
+      font-weight: 500;
+      margin-bottom: 0.75rem;
+    }
+    .timeline-desc {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+    }
+    .timeline-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.375rem;
+      margin-top: 0.875rem;
+    }
+    .timeline-tag {
+      font-size: 0.6875rem;
+      font-family: var(--font-mono);
+      padding: 0.25rem 0.625rem;
+      border-radius: var(--radius-sm);
+      background: var(--accent-light);
+      color: var(--accent);
+      letter-spacing: 0.05em;
+    }
+
+    /* Education grid */
+    .education-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    @media (max-width: 768px) {
+      .education-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    }
+
+    /* ============================================================
+       PROJECTS
+    ============================================================ */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.5rem;
+    }
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: all var(--duration) var(--ease-out-expo);
+      display: flex;
+      flex-direction: column;
+    }
+    .project-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--accent);
+    }
+    .project-card-thumb {
+      height: 180px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.5rem;
+      position: relative;
+      overflow: hidden;
+    }
+    .project-card-body {
+      padding: 1.5rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .project-card-label {
+      font-family: var(--font-mono);
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text-tertiary);
+      margin-bottom: 0.5rem;
+    }
+    .project-card-title {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-bottom: 0.625rem;
+      line-height: 1.3;
+    }
+    .project-card-desc {
+      font-size: 0.875rem;
+      color: var(--text-secondary);
+      line-height: 1.7;
+      flex: 1;
+    }
+    .project-card-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 1.25rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border-subtle);
+    }
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .project-tag {
+      font-size: 0.6rem;
+      font-family: var(--font-mono);
+      padding: 0.2rem 0.5rem;
+      border-radius: var(--radius-sm);
+      background: var(--bg-muted);
+      color: var(--text-tertiary);
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .project-link {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.8125rem;
+      color: var(--accent);
+      font-weight: 500;
+      transition: gap var(--duration-fast);
+    }
+    .project-link:hover { gap: 0.625rem; }
+    .project-link svg { width: 0.875rem; height: 0.875rem; }
+
+    /* ============================================================
+       CERTIFICATES
+    ============================================================ */
+    .certs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.25rem;
+    }
+    .cert-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      transition: all var(--duration) var(--ease-out-expo);
+    }
+    .cert-card:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+      transform: translateX(4px);
+    }
+    .cert-icon {
+      width: 2.5rem; height: 2.5rem;
+      flex-shrink: 0;
+      background: linear-gradient(135deg, var(--gold), var(--gold-light));
+      border-radius: 0.625rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.125rem;
+    }
+    .cert-title {
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.3;
+      margin-bottom: 0.2rem;
+    }
+    .cert-org {
+      font-size: 0.75rem;
+      color: var(--text-tertiary);
+    }
+
+    /* ============================================================
+       TIKTOK / CREATOR SECTION
+    ============================================================ */
+    #creator {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 50%, #0c1f3d 100%);
+      color: var(--white);
+      position: relative;
+      overflow: hidden;
+    }
+    [data-theme="dark"] #creator {
+      background: linear-gradient(135deg, #020810 0%, #06111f 50%, #070f1e 100%);
+    }
+    .creator-bg-element {
+      position: absolute;
+      pointer-events: none;
+    }
+    .creator-bg-element-1 {
+      top: -100px; right: -100px;
+      width: 400px; height: 400px;
+      border-radius: 50%;
+      background: var(--navy-700);
+      filter: blur(100px);
+      opacity: 0.3;
+    }
+    .creator-bg-element-2 {
+      bottom: -80px; left: 10%;
+      width: 300px; height: 300px;
+      border-radius: 50%;
+      background: var(--gold);
+      filter: blur(120px);
+      opacity: 0.07;
+    }
+    .creator-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+    .creator-section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1rem;
+    }
+    .creator-section-label::before {
+      content: '';
+      width: 1.5rem; height: 1px;
+      background: var(--gold);
+    }
+    .creator-title {
+      font-family: var(--font-display);
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      font-weight: 600;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      color: var(--white);
+      margin-bottom: 1.25rem;
+    }
+    .creator-title em {
+      font-style: italic;
+      color: var(--gold);
+    }
+    .creator-desc {
+      font-size: 1rem;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.8;
+      margin-bottom: 2rem;
+    }
+    .creator-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      margin-bottom: 2.5rem;
+    }
+    .creator-stat {
+      text-align: center;
+      padding: 1.25rem;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: var(--radius);
+      transition: all var(--duration) var(--ease-out-expo);
+    }
+    .creator-stat:hover {
+      background: rgba(255,255,255,0.08);
+      border-color: var(--gold);
+      transform: translateY(-2px);
+    }
+    .creator-stat-val {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--white);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+    }
+    .creator-stat-lbl {
+      font-size: 0.6875rem;
+      color: rgba(255,255,255,0.4);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+    .creator-social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    .creator-social-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.875rem;
+      font-weight: 500;
+      padding: 0.6875rem 1.25rem;
+      border-radius: var(--radius-sm);
+      transition: all var(--duration) var(--ease-out-expo);
+    }
+    .creator-social-btn svg { width: 1rem; height: 1rem; }
+    .btn-tiktok {
+      background: rgba(255,255,255,0.08);
+      color: var(--white);
+      border: 1px solid rgba(255,255,255,0.12);
+    }
+    .btn-tiktok:hover {
+      background: rgba(255,255,255,0.15);
+      transform: translateY(-2px);
+    }
+    .btn-facebook {
+      background: rgba(24,119,242,0.15);
+      color: #6aa3f7;
+      border: 1px solid rgba(24,119,242,0.25);
+    }
+    .btn-facebook:hover {
+      background: rgba(24,119,242,0.25);
+      transform: translateY(-2px);
+    }
+
+    /* TikTok "phone mockup" visual */
+    .creator-visual {
+      display: flex;
+      justify-content: flex-end;
+    }
+    .phone-mockup {
+      width: 220px;
+      height: 440px;
+      background: #0a0a0a;
+      border-radius: 2.5rem;
+      border: 2px solid rgba(255,255,255,0.1);
+      box-shadow:
+        0 0 0 4px rgba(255,255,255,0.04),
+        0 40px 80px rgba(0,0,0,0.6);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+    .phone-screen {
+      flex: 1;
+      background: linear-gradient(160deg, #0d1b2e 0%, #1a3560 60%, #0f2448 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      padding: 1.5rem;
+      position: relative;
+    }
+    .phone-tiktok-logo {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+    .phone-username {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: rgba(255,255,255,0.9);
+      font-family: var(--font-mono);
+      letter-spacing: 0.05em;
+    }
+    .phone-content-text {
+      font-size: 0.6875rem;
+      text-align: center;
+      color: rgba(255,255,255,0.45);
+      line-height: 1.6;
+    }
+    .phone-nav {
+      height: 3rem;
+      background: #0a0a0a;
+      border-top: 1px solid rgba(255,255,255,0.06);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      font-size: 1.125rem;
+    }
+
+    @media (max-width: 768px) {
+      .creator-inner { grid-template-columns: 1fr; gap: 2.5rem; }
+      .creator-visual { justify-content: center; }
+      .creator-stats { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    /* ============================================================
+       TESTIMONIALS
+    ============================================================ */
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .testimonial-card {
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-lg);
+      padding: 1.75rem;
+      transition: all var(--duration) var(--ease-out-expo);
+    }
+    .testimonial-card:hover {
+      box-shadow: var(--shadow);
+      border-color: var(--border);
+      transform: translateY(-3px);
+    }
+    .testimonial-quote-mark {
+      font-family: var(--font-display);
+      font-size: 4rem;
+      line-height: 0.5;
+      color: var(--accent);
+      opacity: 0.25;
+      margin-bottom: 1rem;
+      display: block;
+    }
+    .testimonial-text {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 1.5rem;
+      font-style: italic;
+    }
+    .testimonial-author {
+      display: flex;
+      align-items: center;
+      gap: 0.875rem;
+    }
+    .testimonial-avatar {
+      width: 2.5rem; height: 2.5rem;
+      border-radius: 50%;
+      background: var(--accent-light);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.875rem;
+      flex-shrink: 0;
+    }
+    .testimonial-name {
+      font-size: 0.875rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .testimonial-role {
+      font-size: 0.75rem;
+      color: var(--text-tertiary);
+    }
+    .testimonial-stars {
+      color: var(--gold);
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.875rem;
+    }
+
+    /* ============================================================
+       FAQ — ACCORDION
+    ============================================================ */
+    .faq-list {
+      max-width: 52rem;
+      margin: 0 auto;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border-subtle);
+    }
+    .faq-item:first-child {
+      border-top: 1px solid var(--border-subtle);
+    }
+    .faq-question {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      text-align: left;
+      padding: 1.5rem 0;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--text-primary);
+      gap: 1rem;
+      cursor: pointer;
+      transition: color var(--duration-fast);
+    }
+    .faq-question:hover { color: var(--accent); }
+    .faq-chevron {
+      width: 1.25rem; height: 1.25rem;
+      flex-shrink: 0;
+      color: var(--text-tertiary);
+      transition: transform var(--duration) var(--ease-out-expo);
+    }
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height var(--duration-slow) var(--ease-out-expo),
+                  padding var(--duration) var(--ease-out-expo);
+    }
+    .faq-item.open .faq-answer {
+      max-height: 500px;
+    }
+    .faq-answer-inner {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      padding-bottom: 1.5rem;
+    }
+
+    /* ============================================================
+       CONTACT SECTION
+    ============================================================ */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 5fr 4fr;
+      gap: 5rem;
+      align-items: start;
+    }
+    .contact-form {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1rem;
+    }
+    .form-field {
+      display: flex;
+      flex-direction: column;
+      gap: 0.4rem;
+    }
+    .form-label {
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      letter-spacing: 0.02em;
+    }
+    .form-input, .form-textarea {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 1rem;
+      font-size: 0.9375rem;
+      color: var(--text-primary);
+      outline: none;
+      width: 100%;
+      transition: border-color var(--duration-fast), box-shadow var(--duration-fast);
+    }
+    .form-input:focus, .form-textarea:focus {
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px var(--accent-light);
+    }
+    .form-input::placeholder, .form-textarea::placeholder {
+      color: var(--text-tertiary);
+      font-size: 0.875rem;
+    }
+    .form-textarea {
+      resize: vertical;
+      min-height: 130px;
+    }
+    .btn-submit {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      font-size: 0.9375rem;
+      font-weight: 500;
+      padding: 0.875rem 2rem;
+      border-radius: var(--radius-sm);
+      background: var(--navy-800);
+      color: var(--white);
+      transition: all var(--duration) var(--ease-out-expo);
+      cursor: pointer;
+      border: none;
+      width: 100%;
+    }
+    .btn-submit:hover {
+      background: var(--navy-700);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow);
+    }
+    [data-theme="dark"] .btn-submit { background: var(--navy-500); }
+    [data-theme="dark"] .btn-submit:hover { background: var(--navy-400); }
+    .btn-submit svg { width: 1rem; height: 1rem; }
+
+    /* Contact info */
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 1.25rem;
+    }
+    .contact-info-title {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.2;
+      margin-bottom: 0.75rem;
+    }
+    .contact-info-desc {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      line-height: 1.75;
+      margin-bottom: 1.5rem;
+    }
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 0.875rem;
+      padding: 1rem 1.25rem;
+      background: var(--surface);
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius);
+      cursor: pointer;
+      transition: all var(--duration) var(--ease-out-expo);
+      position: relative;
+      overflow: hidden;
+    }
+    .contact-item:hover {
+      border-color: var(--accent);
+      box-shadow: var(--shadow);
+    }
+    .contact-item-icon {
+      width: 2.25rem; height: 2.25rem;
+      flex-shrink: 0;
+      background: var(--accent-light);
+      color: var(--accent);
+      border-radius: 0.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9375rem;
+    }
+    .contact-item-label {
+      font-size: 0.7rem;
+      color: var(--text-tertiary);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.15rem;
+    }
+    .contact-item-value {
+      font-size: 0.9rem;
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+    .copy-badge {
+      position: absolute;
+      right: 1rem;
+      font-size: 0.6875rem;
+      color: var(--text-tertiary);
+      font-family: var(--font-mono);
+      opacity: 0;
+      transition: opacity var(--duration-fast);
+    }
+    .contact-item:hover .copy-badge { opacity: 1; }
+
+    @media (max-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+      .form-row { grid-template-columns: 1fr; }
+    }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer {
+      background: var(--bg-subtle);
+      border-top: 1px solid var(--border-subtle);
+      padding: 3rem 0 2rem;
+    }
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .footer-logo {
+      font-family: var(--font-display);
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--text-primary);
+    }
+    .footer-logo span { color: var(--accent); }
+    .footer-copy {
+      font-size: 0.8125rem;
+      color: var(--text-tertiary);
+      margin-top: 0.25rem;
+    }
+    .footer-social {
+      display: flex;
+      gap: 0.5rem;
+    }
+    .footer-social-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.25rem; height: 2.25rem;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      color: var(--text-secondary);
+      transition: all var(--duration-fast);
+      background: var(--surface);
+    }
+    .footer-social-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-light);
+    }
+    .footer-social-btn svg { width: 1rem; height: 1rem; }
+
+    /* ============================================================
+       BACK TO TOP
+    ============================================================ */
+    #back-to-top {
+      position: fixed;
+      bottom: 2rem; right: 2rem;
+      width: 2.75rem; height: 2.75rem;
+      border-radius: var(--radius-sm);
+      background: var(--navy-800);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: var(--shadow-lg);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(12px);
+      transition: all var(--duration) var(--ease-out-expo);
+      z-index: 100;
+    }
+    #back-to-top.visible {
+      opacity: 1;
+      visibility: visible;
+      transform: none;
+    }
+    #back-to-top:hover {
+      background: var(--navy-700);
+      transform: translateY(-2px);
+    }
+    [data-theme="dark"] #back-to-top { background: var(--navy-500); }
+    #back-to-top svg { width: 1rem; height: 1rem; }
+
+    /* ============================================================
+       DIVIDER
+    ============================================================ */
+    .section-divider {
+      width: 3rem;
+      height: 2px;
+      background: linear-gradient(90deg, var(--accent), transparent);
+      border-radius: 99px;
+      margin: 1.5rem 0;
+    }
+
+    /* ============================================================
+       TOAST NOTIFICATION
+    ============================================================ */
+    .toast {
+      position: fixed;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 0.75rem 1.5rem;
+      border-radius: var(--radius);
+      font-size: 0.875rem;
+      box-shadow: var(--shadow-xl);
+      z-index: 9990;
+      transition: transform var(--duration) var(--ease-out-expo);
+      pointer-events: none;
+      white-space: nowrap;
+    }
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ============================================================
+       MISC RESPONSIVE
+    ============================================================ */
+    @media (max-width: 480px) {
+      :root { --section-py: 4.5rem; }
+      .projects-grid { grid-template-columns: 1fr; }
+      .skills-grid { grid-template-columns: 1fr; }
+      .certs-grid { grid-template-columns: 1fr; }
+      .creator-stats { grid-template-columns: repeat(3,1fr); gap: 0.75rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Loading Screen -->
+  <div id="loading-screen">
+    <div class="loading-monogram">HMĐ<span>.</span></div>
+    <div class="loading-bar-wrap">
+      <div class="loading-bar"></div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursor-dot"></div>
+  <div class="cursor-ring" id="cursor-ring"></div>
+
+  <!-- Scroll Progress -->
+  <div id="scroll-progress"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav id="navbar">
+    <div class="container">
+      <div class="nav-inner">
+        <a href="#hero" class="nav-logo">Hoàng Mạnh <span>Đạt</span></a>
+
+        <div class="nav-links">
+          <a href="#about" class="nav-link">Giới thiệu</a>
+          <a href="#skills" class="nav-link">Kỹ năng</a>
+          <a href="#education" class="nav-link">Học vấn</a>
+          <a href="#projects" class="nav-link">Dự án</a>
+          <a href="#creator" class="nav-link">Creator</a>
+          <a href="#contact" class="nav-link">Liên hệ</a>
+        </div>
+
+        <div class="nav-actions">
+          <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+            <!-- Sun icon -->
+            <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+            </svg>
+            <!-- Moon icon -->
+            <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+          </button>
+          <a href="#contact" class="btn-nav-cta">Liên hệ ngay</a>
+          <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <a href="#about" class="mobile-menu-link" data-close-menu>Giới thiệu</a>
+    <a href="#skills" class="mobile-menu-link" data-close-menu>Kỹ năng</a>
+    <a href="#education" class="mobile-menu-link" data-close-menu>Học vấn</a>
+    <a href="#projects" class="mobile-menu-link" data-close-menu>Dự án</a>
+    <a href="#creator" class="mobile-menu-link" data-close-menu>Creator</a>
+    <a href="#certificates" class="mobile-menu-link" data-close-menu>Chứng chỉ</a>
+    <a href="#contact" class="mobile-menu-link" data-close-menu>Liên hệ</a>
+  </div>
+
+  <!-- ============================================================
+       HERO
+  ============================================================ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <div class="hero-bg-circle hero-bg-circle-1"></div>
+      <div class="hero-bg-circle hero-bg-circle-2"></div>
+      <div class="hero-grid-lines"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-inner">
+        <!-- Text -->
+        <div>
+          <div class="hero-eyebrow">Portfolio & CV Online</div>
+          <h1 class="hero-name">
+            <span class="first-name">Hoàng Mạnh</span>
+            <span class="last-name">Đạt</span>
+          </h1>
+          <p class="hero-title">Sinh viên năm 3 — Đại học Luật Hà Nội</p>
+          <div id="typing-text"><span class="typing-cursor"></span></div>
+          <p class="hero-desc">
+            Đam mê pháp luật, công nghệ và truyền thông số. Đang xây dựng hành trình từ
+            giảng đường luật đến không gian creator — kết nối kiến thức pháp lý với cộng đồng.
+          </p>
+          <div class="hero-actions">
+            <a href="#" class="btn-primary" id="download-cv-btn" download>
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Tải CV
+            </a>
+            <a href="#contact" class="btn-secondary">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+              Liên hệ
+            </a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="hero-stat-value">3+</div>
+              <div class="hero-stat-label">Năm học tập</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">10+</div>
+              <div class="hero-stat-label">Dự án</div>
+            </div>
+            <div>
+              <div class="hero-stat-value">5K+</div>
+              <div class="hero-stat-label">Followers</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Avatar -->
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="hero-avatar-wrap">
+            <div class="hero-avatar-bg"></div>
+            <div class="hero-avatar-img">
+              <!--
+                *** THAY ẢNH ĐẠI DIỆN ***
+                Thay thẻ div.avatar-placeholder bằng:
+                <img src="your-photo.jpg" alt="Hoàng Mạnh Đạt" style="width:100%;height:100%;object-fit:cover;" />
+              -->
+              <div class="avatar-placeholder">
+                <span class="avatar-placeholder-note">// replace with photo</span>
+              </div>
+            </div>
+
+            <!-- Floating badges -->
+            <div class="hero-availability">
+              <div class="hero-availability-dot"></div>
+              Đang tìm kiếm cơ hội
+            </div>
+            <div class="hero-badge">
+              <div class="hero-badge-icon">⚖️</div>
+              <div>
+                <div class="hero-badge-title">Đại học Luật Hà Nội</div>
+                <div class="hero-badge-sub">Sinh viên năm 3 · K48</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       ABOUT
+  ============================================================ -->
+  <section id="about" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Giới thiệu</div>
+        <h2 class="section-title">Về bản thân tôi</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p>
+            Xin chào! Tôi là <strong>Hoàng Mạnh Đạt</strong> — sinh viên năm 3 chuyên ngành Luật tại
+            Đại học Luật Hà Nội. Tôi có niềm đam mê đặc biệt với việc ứng dụng công nghệ vào
+            lĩnh vực pháp lý và truyền thông kiến thức pháp luật đến cộng đồng.
+          </p>
+          <p>
+            Ngoài việc học tập tại trường, tôi tích cực tham gia các hoạt động nghiên cứu khoa học,
+            xây dựng nội dung pháp luật trên nền tảng số và phát triển kỹ năng lập trình frontend.
+            Tôi tin rằng sự giao thoa giữa luật học và công nghệ sẽ tạo ra những giá trị to lớn
+            cho xã hội.
+          </p>
+          <p>
+            Mục tiêu của tôi là trở thành một luật sư chuyên nghiệp đồng thời xây dựng nền tảng
+            truyền thông pháp lý mạnh mẽ, giúp người dân hiểu và tiếp cận pháp luật dễ dàng hơn
+            trong kỷ nguyên số.
+          </p>
+          <div class="section-divider"></div>
+          <p style="font-size:0.875rem; color: var(--text-tertiary);">
+            📍 Hà Nội, Việt Nam &nbsp;·&nbsp;
+            ✉️ Hoangmanhdatofficial@gmail.com &nbsp;·&nbsp;
+            📱 0332 189 239
+          </p>
+        </div>
+
+        <div class="about-highlights">
+          <div class="about-highlight-item reveal reveal-delay-1">
+            <div class="about-highlight-icon">⚖️</div>
+            <div>
+              <div class="about-highlight-title">Kiến thức pháp luật</div>
+              <div class="about-highlight-desc">Chuyên môn Luật Dân sự, Hành chính, Thương mại</div>
+            </div>
+          </div>
+          <div class="about-highlight-item reveal reveal-delay-2">
+            <div class="about-highlight-icon">💻</div>
+            <div>
+              <div class="about-highlight-title">Kỹ năng lập trình</div>
+              <div class="about-highlight-desc">Frontend Development: HTML, CSS, JavaScript</div>
+            </div>
+          </div>
+          <div class="about-highlight-item reveal reveal-delay-3">
+            <div class="about-highlight-icon">📱</div>
+            <div>
+              <div class="about-highlight-title">Content Creator</div>
+              <div class="about-highlight-desc">TikTok pháp luật, video ngắn giáo dục</div>
+            </div>
+          </div>
+          <div class="about-highlight-item reveal reveal-delay-4">
+            <div class="about-highlight-icon">🔬</div>
+            <div>
+              <div class="about-highlight-title">Nghiên cứu khoa học</div>
+              <div class="about-highlight-desc">Tham gia NCKH cấp trường, viết bài pháp lý</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SKILLS
+  ============================================================ -->
+  <section id="skills" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Kỹ năng</div>
+        <h2 class="section-title">Năng lực & Kỹ năng</h2>
+        <p class="section-subtitle">Tổng hợp các kỹ năng chuyên môn, kỹ thuật và mềm đã tích lũy.</p>
+      </div>
+
+      <div class="skills-grid">
+        <!-- Legal Skills -->
+        <div class="skill-category reveal">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">⚖️</div>
+            <div class="skill-category-title">Kỹ năng Pháp lý</div>
+          </div>
+          <div class="skill-item" data-skill="85">
+            <div class="skill-item-header">
+              <span class="skill-name">Luật Dân sự</span>
+              <span class="skill-pct">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.85"></div></div>
+          </div>
+          <div class="skill-item" data-skill="80">
+            <div class="skill-item-header">
+              <span class="skill-name">Luật Hành chính</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.80"></div></div>
+          </div>
+          <div class="skill-item" data-skill="75">
+            <div class="skill-item-header">
+              <span class="skill-name">Luật Thương mại</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.75"></div></div>
+          </div>
+          <div class="skill-item" data-skill="70">
+            <div class="skill-item-header">
+              <span class="skill-name">Luật Hình sự</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.70"></div></div>
+          </div>
+          <div class="skill-item" data-skill="72">
+            <div class="skill-item-header">
+              <span class="skill-name">Nghiên cứu văn bản pháp luật</span>
+              <span class="skill-pct">72%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.72"></div></div>
+          </div>
+        </div>
+
+        <!-- Tech Skills -->
+        <div class="skill-category reveal reveal-delay-1">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">💻</div>
+            <div class="skill-category-title">Kỹ năng Công nghệ</div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-header">
+              <span class="skill-name">HTML / CSS</span>
+              <span class="skill-pct">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.80"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-header">
+              <span class="skill-name">JavaScript</span>
+              <span class="skill-pct">65%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.65"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-header">
+              <span class="skill-name">Microsoft Office</span>
+              <span class="skill-pct">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-header">
+              <span class="skill-name">Canva / Design</span>
+              <span class="skill-pct">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-item-header">
+              <span class="skill-name">Video Editing</span>
+              <span class="skill-pct">70%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-bar-fill" style="--w:0.70"></div></div>
+          </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="skill-category reveal reveal-delay-2">
+          <div class="skill-category-header">
+            <div class="skill-category-icon">🌟</div>
+            <div class="skill-category-title">Kỹ năng Mềm</div>
+          </div>
+          <div class="soft-skills-grid">
+            <span class="soft-skill-chip">Thuyết trình</span>
+            <span class="soft-skill-chip">Phân tích vấn đề</span>
+            <span class="soft-skill-chip">Làm việc nhóm</span>
+            <span class="soft-skill-chip">Tư duy phản biện</span>
+            <span class="soft-skill-chip">Viết lách</span>
+            <span class="soft-skill-chip">Quản lý thời gian</span>
+            <span class="soft-skill-chip">Sáng tạo nội dung</span>
+            <span class="soft-skill-chip">Lãnh đạo</span>
+            <span class="soft-skill-chip">Đàm phán</span>
+            <span class="soft-skill-chip">Nghiên cứu</span>
+            <span class="soft-skill-chip">Giao tiếp</span>
+            <span class="soft-skill-chip">Tiếng Anh</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EDUCATION
+  ============================================================ -->
+  <section id="education" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Học vấn</div>
+        <h2 class="section-title">Hành trình học tập</h2>
+        <p class="section-subtitle">Quá trình học tập và phát triển bản thân qua các năm.</p>
+      </div>
+
+      <div class="education-grid">
+        <div class="timeline reveal">
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-period">2022 — Hiện tại</div>
+            <div class="timeline-title">Cử nhân Luật</div>
+            <div class="timeline-org">Đại học Luật Hà Nội</div>
+            <div class="timeline-desc">
+              Theo học chương trình Cử nhân Luật tại một trong những trường luật hàng đầu Việt Nam.
+              Tham gia nghiên cứu khoa học, moot court, và các câu lạc bộ học thuật.
+              GPA đạt loại Khá–Giỏi trong suốt quá trình học.
+            </div>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Luật Dân sự</span>
+              <span class="timeline-tag">Luật Thương mại</span>
+              <span class="timeline-tag">NCKH</span>
+              <span class="timeline-tag">Moot Court</span>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-period">2019 — 2022</div>
+            <div class="timeline-title">Trung học Phổ thông</div>
+            <div class="timeline-org">Trường THPT (Hà Nội)</div>
+            <div class="timeline-desc">
+              Tốt nghiệp THPT với kết quả xuất sắc. Đạt điểm chuẩn vào
+              Đại học Luật Hà Nội qua kỳ thi THPT Quốc gia.
+              Tích cực tham gia các hoạt động đoàn, hội và nghiên cứu.
+            </div>
+            <div class="timeline-tags">
+              <span class="timeline-tag">Tốt nghiệp xuất sắc</span>
+              <span class="timeline-tag">Hoạt động Đoàn</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Extra info -->
+        <div class="reveal reveal-delay-2">
+          <div class="section-label" style="margin-bottom:1.5rem;">Hoạt động & Ngoại khóa</div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-period">2023 — Hiện tại</div>
+              <div class="timeline-title">Thành viên CLB Pháp lý</div>
+              <div class="timeline-org">Đại học Luật Hà Nội</div>
+              <div class="timeline-desc">
+                Tham gia tổ chức hội thảo, nghiên cứu và tư vấn pháp luật miễn phí cho sinh viên.
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div class="timeline-period">2023 — Hiện tại</div>
+              <div class="timeline-title">TikTok Legal Creator</div>
+              <div class="timeline-org">@hoangmanhdatofficial</div>
+              <div class="timeline-desc">
+                Xây dựng kênh TikTok chia sẻ kiến thức pháp luật phổ thông, tiếp cận hơn 5.000 người xem.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXPERIENCE / PROJECTS
+  ============================================================ -->
+  <section id="projects" class="section">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Dự án</div>
+        <h2 class="section-title">Dự án & Công trình</h2>
+        <p class="section-subtitle">Các dự án, công trình nghiên cứu và sản phẩm cá nhân đã thực hiện.</p>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card reveal">
+          <div class="project-card-thumb" style="background: linear-gradient(135deg,#0c2245,#1a4a8a);">
+            <span>⚖️</span>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-label">Nghiên cứu khoa học</div>
+            <h3 class="project-card-title">Bảo vệ quyền người tiêu dùng trong thương mại điện tử</h3>
+            <p class="project-card-desc">
+              Đề tài NCKH cấp trường về thực trạng và giải pháp hoàn thiện pháp luật bảo vệ
+              quyền người tiêu dùng trong bối cảnh bùng nổ thương mại điện tử tại Việt Nam.
+            </p>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="project-tag">Pháp luật</span>
+                <span class="project-tag">E-commerce</span>
+                <span class="project-tag">NCKH</span>
+              </div>
+              <a href="#" class="project-link">
+                Xem
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card reveal reveal-delay-1">
+          <div class="project-card-thumb" style="background: linear-gradient(135deg,#1a1a2e,#16213e);">
+            <span>📱</span>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-label">Content Creation</div>
+            <h3 class="project-card-title">Kênh TikTok Pháp luật</h3>
+            <p class="project-card-desc">
+              Xây dựng và phát triển kênh TikTok chuyên chia sẻ kiến thức pháp luật dễ hiểu,
+              gần gũi. Đã đạt hơn 5.000 lượt theo dõi và nhiều video viral trong cộng đồng.
+            </p>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="project-tag">TikTok</span>
+                <span class="project-tag">Legal</span>
+                <span class="project-tag">Creator</span>
+              </div>
+              <a href="#creator" class="project-link">
+                Xem
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card reveal reveal-delay-2">
+          <div class="project-card-thumb" style="background: linear-gradient(135deg,#071428,#123569);">
+            <span>💻</span>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-label">Web Development</div>
+            <h3 class="project-card-title">CV / Portfolio cá nhân</h3>
+            <p class="project-card-desc">
+              Website CV và portfolio cá nhân với thiết kế hiện đại, responsive,
+              tối ưu SEO. Xây dựng bằng HTML, CSS, JavaScript thuần với animations mượt mà.
+            </p>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="project-tag">HTML</span>
+                <span class="project-tag">CSS</span>
+                <span class="project-tag">JS</span>
+              </div>
+              <a href="#" class="project-link">
+                Live
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card reveal reveal-delay-3">
+          <div class="project-card-thumb" style="background: linear-gradient(135deg,#1a3560,#2a5298);">
+            <span>📝</span>
+          </div>
+          <div class="project-card-body">
+            <div class="project-card-label">Blog & Viết lách</div>
+            <h3 class="project-card-title">Legal Blog — Góc nhìn pháp lý</h3>
+            <p class="project-card-desc">
+              Series bài viết phân tích các vấn đề pháp lý thời sự, hướng dẫn pháp luật
+              thực tiễn và chia sẻ kinh nghiệm học luật dành cho sinh viên.
+            </p>
+            <div class="project-card-footer">
+              <div class="project-tags">
+                <span class="project-tag">Blog</span>
+                <span class="project-tag">Pháp lý</span>
+                <span class="project-tag">SEO</span>
+              </div>
+              <a href="#" class="project-link">
+                Đọc
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CERTIFICATES
+  ============================================================ -->
+  <section id="certificates" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Chứng chỉ</div>
+        <h2 class="section-title">Thành tích & Chứng chỉ</h2>
+        <p class="section-subtitle">Các chứng chỉ và thành tích nổi bật trong quá trình học tập và phát triển.</p>
+      </div>
+      <div class="certs-grid">
+        <div class="cert-card reveal">
+          <div class="cert-icon">🏆</div>
+          <div>
+            <div class="cert-title">Chứng chỉ Ngoại ngữ B1</div>
+            <div class="cert-org">Tiếng Anh — ĐHNN Hà Nội · 2023</div>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-1">
+          <div class="cert-icon">📜</div>
+          <div>
+            <div class="cert-title">Nghiên cứu Khoa học Sinh viên</div>
+            <div class="cert-org">Giải Ba — Đại học Luật Hà Nội · 2024</div>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-2">
+          <div class="cert-icon">🎖️</div>
+          <div>
+            <div class="cert-title">Tin học Văn phòng</div>
+            <div class="cert-org">MOS / IC3 · 2023</div>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-3">
+          <div class="cert-icon">⭐</div>
+          <div>
+            <div class="cert-title">Kỹ năng Thuyết trình & MC</div>
+            <div class="cert-org">CLB Kỹ năng mềm — 2023</div>
+          </div>
+        </div>
+        <div class="cert-card reveal">
+          <div class="cert-icon">🌐</div>
+          <div>
+            <div class="cert-title">Digital Marketing Cơ bản</div>
+            <div class="cert-org">Google Digital Garage · 2024</div>
+          </div>
+        </div>
+        <div class="cert-card reveal reveal-delay-1">
+          <div class="cert-icon">🎓</div>
+          <div>
+            <div class="cert-title">Sinh viên Giỏi năm học 2022–2023</div>
+            <div class="cert-org">Đại học Luật Hà Nội</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CREATOR / TIKTOK
+  ============================================================ -->
+  <section id="creator" class="section">
+    <div class="container">
+      <div class="creator-inner">
+        <div>
+          <div class="creator-section-label reveal">TikTok & Creator</div>
+          <h2 class="creator-title reveal" style="color: var(--text-primary)">
+            Pháp luật — <em style="color: var(--accent)">dễ hiểu,<br/>gần gũi hơn.</em>
+          </h2>
+          <p class="creator-desc reveal" style="color: var(--text-secondary)">
+            Tôi tin rằng mọi người đều xứng đáng được hiểu pháp luật. Kênh TikTok của tôi
+            biến những điều khoản phức tạp thành những video ngắn gọn, thú vị và dễ nhớ —
+            giúp cộng đồng tự bảo vệ quyền lợi của mình.
+          </p>
+          <div class="creator-stats reveal">
+            <div class="creator-stat">
+              <div class="creator-stat-val" style="color: var(--text-primary)">5K+</div>
+              <div class="creator-stat-lbl" style="color: var(--text-tertiary)">Followers</div>
+            </div>
+            <div class="creator-stat">
+              <div class="creator-stat-val" style="color: var(--text-primary)">50+</div>
+              <div class="creator-stat-lbl" style="color: var(--text-tertiary)">Videos</div>
+            </div>
+            <div class="creator-stat">
+              <div class="creator-stat-val" style="color: var(--text-primary)">100K+</div>
+              <div class="creator-stat-lbl" style="color: var(--text-tertiary)">Lượt xem</div>
+            </div>
+          </div>
+          <div class="creator-social-links reveal">
+            <a href="#" class="creator-social-btn btn-tiktok" style="background: var(--bg-muted); color: var(--text-primary); border-color: var(--border);" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34l.01-8.55a8.27 8.27 0 004.85 1.56V4.87a4.85 4.85 0 01-1.09-.18z"/></svg>
+              TikTok của tôi
+            </a>
+            <a href="https://www.facebook.com/hoang.at.578508/" class="creator-social-btn btn-facebook" style="background: rgba(24,119,242,0.08); color: #1877f2; border-color: rgba(24,119,242,0.2);" target="_blank" rel="noopener">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Facebook
+            </a>
+          </div>
+        </div>
+
+        <!-- Phone Mockup -->
+        <div class="hero-visual reveal reveal-delay-2">
+          <div class="phone-mockup">
+            <div class="phone-screen">
+              <div class="phone-tiktok-logo">🎵</div>
+              <div class="phone-username">@HoangManhDat</div>
+              <div class="phone-content-text">
+                Luật sư tương lai<br/>chia sẻ pháp luật<br/>cho mọi người 🇻🇳⚖️
+              </div>
+              <div style="margin-top:1rem; display:flex; gap:0.5rem; flex-direction:column; width:100%">
+                <div style="height:4px; background:rgba(255,255,255,0.15); border-radius:99px; overflow:hidden">
+                  <div style="height:100%;width:65%;background:linear-gradient(90deg,var(--navy-400),var(--gold));border-radius:99px;"></div>
+                </div>
+                <div style="display:flex;justify-content:space-between; font-size:0.6rem; color:rgba(255,255,255,0.3); font-family: var(--font-mono)">
+                  <span>5.2K followers</span>
+                  <span>100K+ views</span>
+                </div>
+              </div>
+            </div>
+            <div class="phone-nav">
+              <span style="opacity:0.4">🏠</span>
+              <span style="opacity:0.4">🔍</span>
+              <span style="background: var(--navy-600); padding: 2px 8px; border-radius: 4px; font-size: 0.8rem">➕</span>
+              <span style="opacity:0.4">📩</span>
+              <span style="opacity:0.9">👤</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       TESTIMONIALS
+  ============================================================ -->
+  <section id="testimonials" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center; max-width: 48rem; margin-left:auto; margin-right:auto;">
+        <div class="section-label">Nhận xét</div>
+        <h2 class="section-title">Những gì mọi người nói</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Nhận xét từ thầy cô, bạn bè và cộng đồng về hành trình học tập và sáng tạo nội dung.</p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal">
+          <span class="testimonial-quote-mark">"</span>
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            Đạt là một sinh viên chăm chỉ, có tư duy phân tích pháp luật sắc bén. Đặc biệt ấn tượng
+            với cách bạn truyền đạt kiến thức pháp lý một cách dễ hiểu và gần gũi với cộng đồng.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">GV</div>
+            <div>
+              <div class="testimonial-name">Giảng viên hướng dẫn NCKH</div>
+              <div class="testimonial-role">Đại học Luật Hà Nội</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-1">
+          <span class="testimonial-quote-mark">"</span>
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            Xem kênh TikTok của Đạt, tôi mới hiểu được nhiều vấn đề pháp lý trong cuộc sống.
+            Nội dung rất thực tế, dễ tiếp thu và luôn được cập nhật kịp thời.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">NT</div>
+            <div>
+              <div class="testimonial-name">Nguyễn Thảo</div>
+              <div class="testimonial-role">Người xem TikTok · Hà Nội</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card reveal reveal-delay-2">
+          <span class="testimonial-quote-mark">"</span>
+          <div class="testimonial-stars">★★★★★</div>
+          <p class="testimonial-text">
+            Là bạn học cùng lớp, tôi luôn ngưỡng mộ khả năng làm việc đa nhiệm của Đạt —
+            vừa học tốt, vừa làm content, vừa code. Thực sự là tấm gương học tập.
+          </p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">MH</div>
+            <div>
+              <div class="testimonial-name">Minh Hoàng</div>
+              <div class="testimonial-role">Bạn học · ĐH Luật Hà Nội</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FAQ
+  ============================================================ -->
+  <section id="faq" class="section">
+    <div class="container">
+      <div class="section-header reveal" style="text-align:center; max-width: 48rem; margin-left:auto; margin-right:auto;">
+        <div class="section-label">FAQ</div>
+        <h2 class="section-title">Câu hỏi thường gặp</h2>
+        <p class="section-subtitle" style="margin: 0 auto;">Những câu hỏi phổ biến về bản thân, kỹ năng và định hướng tương lai.</p>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question">
+            Bạn đang tìm kiếm cơ hội gì?
+            <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Tôi đang tìm kiếm cơ hội thực tập tại các văn phòng luật, công ty luật, hoặc
+              các tổ chức phi lợi nhuận về pháp lý. Ngoài ra, tôi cũng mở cửa với các cơ hội
+              hợp tác về content creation pháp luật và phát triển web cho các dự án pháp lý.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Trình độ tiếng Anh của bạn như thế nào?
+            <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Tôi đã đạt chứng chỉ Tiếng Anh B1 và đang tiếp tục học lên B2. Tôi có thể
+              đọc, hiểu các văn bản pháp luật tiếng Anh, giao tiếp cơ bản trong môi trường
+              làm việc quốc tế và viết email chuyên nghiệp.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Bạn có kinh nghiệm thực tế trong lĩnh vực luật chưa?
+            <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Tôi đã tham gia tư vấn pháp luật miễn phí trong khuôn khổ CLB pháp lý của trường,
+              nghiên cứu khoa học về luật thương mại điện tử, và thực tập tìm hiểu tại một số
+              cơ quan pháp lý. Tôi rất mong có cơ hội học hỏi thêm trong môi trường chuyên nghiệp.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Tại sao bạn vừa học luật vừa làm content creator?
+            <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Tôi nhận ra rằng nhiều người còn thiếu kiến thức pháp lý cơ bản để bảo vệ quyền lợi
+              của mình. TikTok là nền tảng tuyệt vời để truyền đạt kiến thức này một cách ngắn gọn
+              và dễ hiểu. Đây cũng giúp tôi củng cố kiến thức, phát triển kỹ năng giao tiếp và
+              xây dựng thương hiệu cá nhân song song với việc học.
+            </div>
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            Bạn có nhận làm freelance không?
+            <svg class="faq-chevron" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer-inner">
+              Có! Tôi nhận viết bài pháp lý, tư vấn sơ bộ pháp lý, tạo nội dung pháp luật cho
+              các doanh nghiệp và tổ chức, thiết kế website cơ bản. Hãy liên hệ với tôi qua email
+              hoặc form liên hệ bên dưới để trao đổi thêm.
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT
+  ============================================================ -->
+  <section id="contact" class="section section-alt">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-label">Liên hệ</div>
+        <h2 class="section-title">Kết nối với tôi</h2>
+        <p class="section-subtitle">Sẵn sàng hợp tác, tư vấn hay chỉ đơn giản là nói chuyện. Hãy liên hệ!</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="reveal">
+          <div class="contact-form">
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label">Họ và tên</label>
+                <input class="form-input" type="text" placeholder="Nguyễn Văn A" />
+              </div>
+              <div class="form-field">
+                <label class="form-label">Email</label>
+                <input class="form-input" type="email" placeholder="email@example.com" />
+              </div>
+            </div>
+            <div class="form-field">
+              <label class="form-label">Chủ đề</label>
+              <input class="form-input" type="text" placeholder="Hợp tác / Thực tập / Tư vấn..." />
+            </div>
+            <div class="form-field">
+              <label class="form-label">Tin nhắn</label>
+              <textarea class="form-textarea" placeholder="Nội dung bạn muốn chia sẻ..."></textarea>
+            </div>
+            <button class="btn-submit" id="contact-submit">
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Gửi tin nhắn
+            </button>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal reveal-delay-2">
+          <h3 class="contact-info-title">Thông tin<br/>liên hệ</h3>
+          <p class="contact-info-desc">
+            Tôi luôn sẵn sàng lắng nghe và kết nối. Phản hồi thường trong vòng 24 giờ.
+          </p>
+
+          <div class="contact-item" onclick="copyText('Hoangmanhdatofficial@gmail.com', 'Email đã copy!')">
+            <div class="contact-item-icon">✉️</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">Hoangmanhdatofficial@gmail.com</div>
+            </div>
+            <span class="copy-badge">copy →</span>
+          </div>
+
+          <div class="contact-item" onclick="copyText('0332189239', 'Số điện thoại đã copy!')">
+            <div class="contact-item-icon">📱</div>
+            <div>
+              <div class="contact-item-label">Điện thoại</div>
+              <div class="contact-item-value">0332 189 239</div>
+            </div>
+            <span class="copy-badge">copy →</span>
+          </div>
+
+          <a href="https://www.facebook.com/hoang.at.578508/" class="contact-item" target="_blank" rel="noopener" style="display:flex; text-decoration:none;">
+            <div class="contact-item-icon">👤</div>
+            <div>
+              <div class="contact-item-label">Facebook</div>
+              <div class="contact-item-value">Hoàng Mạnh Đạt</div>
+            </div>
+            <span class="copy-badge">mở →</span>
+          </a>
+
+          <div class="contact-item" style="cursor:default;">
+            <div class="contact-item-icon">📍</div>
+            <div>
+              <div class="contact-item-label">Địa chỉ</div>
+              <div class="contact-item-value">Hà Nội, Việt Nam</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <div class="footer-logo">Hoàng Mạnh <span>Đạt</span></div>
+          <div class="footer-copy">© 2025 Hoàng Mạnh Đạt. All rights reserved.</div>
+        </div>
+
+        <div class="footer-social">
+          <!-- Facebook -->
+          <a href="https://www.facebook.com/hoang.at.578508/" class="footer-social-btn" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <!-- TikTok -->
+          <a href="#" class="footer-social-btn" target="_blank" rel="noopener" aria-label="TikTok">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34l.01-8.55a8.27 8.27 0 004.85 1.56V4.87a4.85 4.85 0 01-1.09-.18z"/></svg>
+          </a>
+          <!-- Email -->
+          <a href="mailto:Hoangmanhdatofficial@gmail.com" class="footer-social-btn" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button id="back-to-top" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ============================================================
+       JAVASCRIPT
+  ============================================================ -->
+  <script>
+    /* =========================================================
+       LOADING SCREEN
+    ========================================================= */
+    window.addEventListener('load', () => {
+      setTimeout(() => {
+        document.getElementById('loading-screen').classList.add('hidden');
+      }, 1600);
+    });
+
+    /* =========================================================
+       THEME TOGGLE
+    ========================================================= */
+    const html = document.documentElement;
+    const themeToggle = document.getElementById('theme-toggle');
+    const savedTheme = localStorage.getItem('theme') || 'light';
+    html.setAttribute('data-theme', savedTheme);
+
+    themeToggle.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      const next = current === 'light' ? 'dark' : 'light';
+      html.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+    });
+
+    /* =========================================================
+       NAVBAR SCROLL
+    ========================================================= */
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    /* =========================================================
+       SCROLL PROGRESS
+    ========================================================= */
+    const progressBar = document.getElementById('scroll-progress');
+    window.addEventListener('scroll', () => {
+      const scrolled = (window.scrollY / (document.documentElement.scrollHeight - window.innerHeight)) * 100;
+      progressBar.style.width = scrolled + '%';
+    }, { passive: true });
+
+    /* =========================================================
+       BACK TO TOP
+    ========================================================= */
+    const backToTop = document.getElementById('back-to-top');
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('visible', window.scrollY > 400);
+    }, { passive: true });
+
+    /* =========================================================
+       HAMBURGER / MOBILE MENU
+    ========================================================= */
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    hamburger.addEventListener('click', () => {
+      hamburger.classList.toggle('open');
+      mobileMenu.classList.toggle('open');
+      document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : '';
+    });
+
+    document.querySelectorAll('[data-close-menu]').forEach(link => {
+      link.addEventListener('click', () => {
+        hamburger.classList.remove('open');
+        mobileMenu.classList.remove('open');
+        document.body.style.overflow = '';
+      });
+    });
+
+    /* =========================================================
+       TYPING ANIMATION
+    ========================================================= */
+    const phrases = [
+      'Sinh viên Luật ⚖️',
+      'Legal Content Creator 📱',
+      'Frontend Developer 💻',
+      'TikTok Pháp luật 🎵',
+      'Nghiên cứu khoa học 🔬',
+    ];
+    let phraseIndex = 0, charIndex = 0, isDeleting = false;
+    const typingEl = document.getElementById('typing-text');
+
+    function type() {
+      const current = phrases[phraseIndex];
+      if (isDeleting) {
+        charIndex--;
+      } else {
+        charIndex++;
+      }
+
+      typingEl.innerHTML = current.substring(0, charIndex) + '<span class="typing-cursor"></span>';
+
+      let delay = isDeleting ? 60 : 100;
+
+      if (!isDeleting && charIndex === current.length) {
+        delay = 2000;
+        isDeleting = true;
+      } else if (isDeleting && charIndex === 0) {
+        isDeleting = false;
+        phraseIndex = (phraseIndex + 1) % phrases.length;
+        delay = 400;
+      }
+
+      setTimeout(type, delay);
+    }
+    setTimeout(type, 800);
+
+    /* =========================================================
+       SCROLL REVEAL
+    ========================================================= */
+    const revealEls = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+
+    revealEls.forEach(el => revealObserver.observe(el));
+
+    /* =========================================================
+       SKILL BAR ANIMATION
+    ========================================================= */
+    const skillBars = document.querySelectorAll('.skill-bar-fill');
+    const skillObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          const fill = entry.target;
+          const w = parseFloat(fill.style.getPropertyValue('--w') || '0.7');
+          setTimeout(() => {
+            fill.style.transform = `scaleX(${w})`;
+            fill.classList.add('animated');
+          }, 200);
+          skillObserver.unobserve(fill);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    skillBars.forEach(bar => skillObserver.observe(bar));
+
+    /* =========================================================
+       FAQ ACCORDION
+    ========================================================= */
+    document.querySelectorAll('.faq-question').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const item = btn.closest('.faq-item');
+        const isOpen = item.classList.contains('open');
+        document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+        if (!isOpen) item.classList.add('open');
+      });
+    });
+
+    /* =========================================================
+       CUSTOM CURSOR
+    ========================================================= */
+    const cursorDot  = document.getElementById('cursor-dot');
+    const cursorRing = document.getElementById('cursor-ring');
+    let cursorX = 0, cursorY = 0;
+    let ringX = 0, ringY = 0;
+
+    document.addEventListener('mousemove', (e) => {
+      cursorX = e.clientX;
+      cursorY = e.clientY;
+      cursorDot.style.left = cursorX + 'px';
+      cursorDot.style.top  = cursorY + 'px';
+    });
+
+    function animateRing() {
+      ringX += (cursorX - ringX) * 0.12;
+      ringY += (cursorY - ringY) * 0.12;
+      cursorRing.style.left = ringX + 'px';
+      cursorRing.style.top  = ringY + 'px';
+      requestAnimationFrame(animateRing);
+    }
+    animateRing();
+
+    document.querySelectorAll('a, button, .contact-item, .project-card, .skill-category').forEach(el => {
+      el.addEventListener('mouseenter', () => cursorRing.classList.add('hover'));
+      el.addEventListener('mouseleave', () => cursorRing.classList.remove('hover'));
+    });
+
+    /* =========================================================
+       TOAST NOTIFICATION
+    ========================================================= */
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      toast.textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => toast.classList.remove('show'), 2500);
+    }
+
+    function copyText(text, msg) {
+      navigator.clipboard.writeText(text).then(() => showToast(msg || 'Đã copy!'));
+    }
+
+    /* =========================================================
+       CONTACT FORM
+    ========================================================= */
+    document.getElementById('contact-submit').addEventListener('click', () => {
+      showToast('✅ Tin nhắn đã được gửi thành công!');
+    });
+
+    /* =========================================================
+       SMOOTH ANCHOR SCROLLING
+    ========================================================= */
+    document.querySelectorAll('a[href^="#"]').forEach(link => {
+      link.addEventListener('click', (e) => {
+        const target = document.querySelector(link.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = navbar.offsetHeight + 16;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+
+    /* =========================================================
+       ACTIVE NAV LINK
+    ========================================================= */
+    const sections = document.querySelectorAll('section[id]');
+    const navLinks = document.querySelectorAll('.nav-link');
+
+    const sectionObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          navLinks.forEach(l => l.style.color = '');
+          const active = document.querySelector(`.nav-link[href="#${entry.target.id}"]`);
+          if (active) active.style.color = 'var(--accent)';
+        }
+      });
+    }, { threshold: 0.4 });
+
+    sections.forEach(s => sectionObserver.observe(s));
+  </script>
+
+  <!-- JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Hoàng Mạnh Đạt",
+    "jobTitle": "Sinh viên Luật",
+    "affiliation": {
+      "@type": "EducationalOrganization",
+      "name": "Đại học Luật Hà Nội"
+    },
+    "email": "Hoangmanhdatofficial@gmail.com",
+    "telephone": "+84332189239",
+    "url": "https://hoangmanhdatofficial.github.io",
+    "sameAs": [
+      "https://www.facebook.com/hoang.at.578508/"
+    ]
+  }
+  </script>
+</body>
+</html>
